@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Home - My Web App{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h1>Welcome to My Web Application</h1>
+    <p>This is a simple Flask web application deployed on an AWS EC2 instance.</p>
+    <p>Built to demonstrate cloud deployment using DevOps practices.</p>
+</div>
+
+<div class="features">
+    <div class="card">
+        <h3>Flask</h3>
+        <p>Lightweight Python web framework used to build this application.</p>
+    </div>
+    <div class="card">
+        <h3>Gunicorn</h3>
+        <p>Production-grade WSGI server serving the application.</p>
+    </div>
+    <div class="card">
+        <h3>AWS EC2</h3>
+        <p>Deployed on an Amazon EC2 instance running Ubuntu.</p>
+    </div>
+</div>
+{% endblock %}
