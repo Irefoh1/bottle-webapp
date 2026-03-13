@@ -14,7 +14,7 @@ if [ -d "simple-web-app" ]; then
     cd simple-web-app
     git pull origin main
 else
-    git clone https://github.com/YOUR_USERNAME/simple-web-app.git
+    git clone https://github.com/Irefoh1/bottle-webapp.git
     cd simple-web-app
 fi
 
